@@ -167,8 +167,8 @@ importers:
   .:
     dependencies:
       '@unocss/reset':
-        specifier: ^66.13.0
-        version: 66.13.0
+        specifier: ^66.13.1
+        version: 66.13.1
       preact:
         specifier: ^11.3.0
         version: 11.3.0(preact-render-to-string@6.8.0)
@@ -1034,8 +1034,8 @@ packages:
   '@unocss/preset-wind@66.13.1':
     resolution: {integrity: sha512-8E5ZwSdR4ivQLoRulyjBAbUgu+hh1sCI9bOaBAVCiMFF2uZx80IYYTCrNUOFy5MflokmmC6YOsT0lPS7dVmrEA==}
 
-  '@unocss/reset@66.13.0':
-    resolution: {integrity: sha512-pLO7YxYPoKNRAyfeWK0szaow/8V7uCoKjARiUZ6vKKPdTFYXAI182PD6rarLozS13KQjjtjYfBmKNkbs843GHg==}
+  '@unocss/reset@66.13.1':
+    resolution: {integrity: sha512-1ckM8nAqmrw6BDNl+Y2rxBE875fln7m/BXk7ZK5OSgn7ppo0msAX8vgwzGRDpn/TExDuT5tpRWw9glnOcyzImA==}
 
   '@unocss/rollup@66.13.1':
     resolution: {integrity: sha512-s/uDWRbnlI2C3FRJQRQG1zS9NeLPyoeXB0JivPbdVbj5oj45i0ky2rA5ziDL2IzrDvDcK1zcp0UMPsxFhuirpA==}
@@ -2253,7 +2253,7 @@ snapshots:
       '@unocss/core': 66.13.1
       '@unocss/preset-wind3': 66.13.1
 
-  '@unocss/reset@66.13.0': {}
+  '@unocss/reset@66.13.1': {}
 
   '@unocss/rollup@66.13.1(rollup@4.64.5)':
     dependencies:
